@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">SolidBuild | Modern Construction & Concrete</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <span class="logo-text">Solid<span class="text-primary">Build</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home" data-i18n="navHome">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navAbout">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services" data-i18n="navServices">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navProjects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center ms-lg-3 mt-3 mt-lg-0">
+                    <button id="langToggle" class="btn btn-outline-primary btn-sm lang-btn">العربية</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero d-flex align-items-center">
+        <div class="hero-overlay"></div>
+        <div class="container text-center text-white position-relative" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="display-3 fw-bold mb-4" data-i18n="heroTitle">Building the Future with Solid Foundations</h1>
+            <p class="lead mb-5" data-i18n="heroSubtitle">We provide top-quality concrete and construction services for residential, commercial, and industrial projects.</p>
+            <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 me-2 hero-btn" data-i18n="heroBtnQuote">Get a Quote</a>
+            <a href="#services" class="btn btn-outline-light btn-lg px-5 py-3 hero-btn" data-i18n="heroBtnServices">Our Services</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <div class="about-img-wrapper position-relative">
+                        <img src="images/about.png" alt="About Us" class="img-fluid rounded shadow-lg">
+                        <div class="experience-badge">
+                            <span class="fs-2 fw-bold">20+</span>
+                            <br>
+                            <span data-i18n="yearsExp">Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h5 class="text-primary text-uppercase fw-bold mb-3" data-i18n="aboutSubtitle">About Us</h5>
+                    <h2 class="display-6 fw-bold mb-4" data-i18n="aboutTitle">Commitment to Excellence in Every Project</h2>
+                    <p class="text-muted mb-4" data-i18n="aboutText1">With over two decades of experience in the construction and concrete industry, we have built a reputation for delivering high-quality, durable, and structurally sound projects. Our team of expert engineers and skilled workers are dedicated to turning your vision into reality.</p>
+                    <p class="text-muted mb-4" data-i18n="aboutText2">We utilize the latest technologies and highest grade materials to ensure safety, efficiency, and sustainability in everything we build.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-sm-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-box me-3"><i class="fas fa-hard-hat"></i></div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold" data-i18n="aboutFeature1">Expert Team</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 mb-3">
+                            <div class="d-flex align-items-center">
+                                <div class="icon-box me-3"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold" data-i18n="aboutFeature2">Quality Assured</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-primary text-uppercase fw-bold" data-i18n="servicesSubtitle">Our Services</h5>
+                <h2 class="display-6 fw-bold" data-i18n="servicesTitle">What We Offer</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card text-center p-4 h-100 rounded shadow-sm bg-white">
+                        <div class="service-icon mb-4"><i class="fas fa-truck-monster"></i></div>
+                        <h4 class="mb-3" data-i18n="srv1Title">Concrete Works</h4>
+                        <p class="text-muted" data-i18n="srv1Text">High-quality ready-mix concrete, pouring, and finishing for all structural needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card text-center p-4 h-100 rounded shadow-sm bg-white">
+                        <div class="service-icon mb-4"><i class="fas fa-building"></i></div>
+                        <h4 class="mb-3" data-i18n="srv2Title">Construction</h4>
+                        <p class="text-muted" data-i18n="srv2Text">End-to-end building construction services from foundation to roof.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card text-center p-4 h-100 rounded shadow-sm bg-white">
+                        <div class="service-icon mb-4"><i class="fas fa-paint-roller"></i></div>
+                        <h4 class="mb-3" data-i18n="srv3Title">Finishing</h4>
+                        <p class="text-muted" data-i18n="srv3Text">Premium interior and exterior finishing, bringing aesthetics to structure.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card text-center p-4 h-100 rounded shadow-sm bg-white">
+                        <div class="service-icon mb-4"><i class="fas fa-drafting-compass"></i></div>
+                        <h4 class="mb-3" data-i18n="srv4Title">Engineering Supervision</h4>
+                        <p class="text-muted" data-i18n="srv4Text">Expert oversight to ensure projects meet design, safety, and quality standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h5 class="text-primary text-uppercase fw-bold mb-3" data-i18n="whySubtitle">Why Choose Us</h5>
+                    <h2 class="display-6 fw-bold mb-4" data-i18n="whyTitle">Building Trust Through Quality</h2>
+                    <p class="text-muted mb-5" data-i18n="whyText">We don't just build structures; we build long-lasting relationships with our clients through transparency, reliability, and superior craftsmanship.</p>
+                    
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex">
+                                <div class="feature-icon me-3"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <h5 class="fw-bold" data-i18n="feat1Title">Top Quality</h5>
+                                    <p class="text-muted small" data-i18n="feat1Text">Best materials used.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex">
+                                <div class="feature-icon me-3"><i class="fas fa-clock"></i></div>
+                                <div>
+                                    <h5 class="fw-bold" data-i18n="feat2Title">On Time</h5>
+                                    <p class="text-muted small" data-i18n="feat2Text">Strict adherence to schedules.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex">
+                                <div class="feature-icon me-3"><i class="fas fa-shield-alt"></i></div>
+                                <div>
+                                    <h5 class="fw-bold" data-i18n="feat3Title">Safety First</h5>
+                                    <p class="text-muted small" data-i18n="feat3Text">Zero compromise on safety.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="feature-item d-flex">
+                                <div class="feature-icon me-3"><i class="fas fa-handshake"></i></div>
+                                <div>
+                                    <h5 class="fw-bold" data-i18n="feat4Title">Commitment</h5>
+                                    <p class="text-muted small" data-i18n="feat4Text">Dedicated to client satisfaction.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="images/whyus.png" alt="Why Choose Us" class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-primary text-uppercase fw-bold" data-i18n="projectsSubtitle">Our Portfolio</h5>
+                <h2 class="display-6 fw-bold" data-i18n="projectsTitle">Featured Projects</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-card position-relative overflow-hidden rounded">
+                        <img src="images/proj1.png" alt="Project 1" class="img-fluid w-100">
+                        <div class="project-overlay d-flex flex-column justify-content-end p-4">
+                            <h4 class="text-white mb-1" data-i18n="proj1Title">Commercial Complex</h4>
+                            <p class="text-white-50 mb-0" data-i18n="proj1Cat">Construction & Concrete</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-card position-relative overflow-hidden rounded">
+                        <img src="images/proj2.png" alt="Project 2" class="img-fluid w-100">
+                        <div class="project-overlay d-flex flex-column justify-content-end p-4">
+                            <h4 class="text-white mb-1" data-i18n="proj2Title">Residential Tower</h4>
+                            <p class="text-white-50 mb-0" data-i18n="proj2Cat">Finishing</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-card position-relative overflow-hidden rounded">
+                        <img src="images/proj3.png" alt="Project 3" class="img-fluid w-100">
+                        <div class="project-overlay d-flex flex-column justify-content-end p-4">
+                            <h4 class="text-white mb-1" data-i18n="proj3Title">Bridge Foundation</h4>
+                            <p class="text-white-50 mb-0" data-i18n="proj3Cat">Concrete Works</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h5 class="text-primary text-uppercase fw-bold" data-i18n="contactSubtitle">Contact Us</h5>
+                <h2 class="display-6 fw-bold" data-i18n="contactTitle">Get In Touch</h2>
+            </div>
+            
+            <div class="row g-5">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="contact-info bg-light p-5 rounded h-100">
+                        <h4 class="mb-4 fw-bold" data-i18n="contactInfoTitle">Contact Information</h4>
+                        
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="contact-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1 fw-bold" data-i18n="addressTitle">Location</h6>
+                                <p class="text-muted mb-0" data-i18n="addressText">123 Construction Avenue, Building City</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="contact-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1 fw-bold" data-i18n="phoneTitle">Phone</h6>
+                                <p class="text-muted mb-0">+20 106 660 8128</p>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-4">
+                            <div class="contact-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-1 fw-bold" data-i18n="emailTitle">Email</h6>
+                                <p class="text-muted mb-0">info@solidbuild.com</p>
+                            </div>
+                        </div>
+                        
+                        <hr class="my-4">
+                        
+                        <a href="https://wa.me/201066608128" target="_blank" class="btn btn-success w-100 py-3 rounded d-flex align-items-center justify-content-center">
+                            <i class="fab fa-whatsapp fs-4 me-2"></i> <span data-i18n="whatsappBtn">Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7" data-aos="fade-left">
+                    <form id="contactForm" class="contact-form p-4 p-md-5 border rounded shadow-sm">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label" data-i18n="formName">Your Name</label>
+                                <input type="text" class="form-control form-control-lg" id="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label" data-i18n="formPhone">Phone Number</label>
+                                <input type="tel" class="form-control form-control-lg" id="phone" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label" data-i18n="formMessage">Message</label>
+                                <textarea class="form-control form-control-lg" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg w-100" data-i18n="formSubmit">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="row mt-5" data-aos="fade-up">
+                <div class="col-12">
+                    <div class="map-container rounded overflow-hidden shadow-sm" style="height: 400px;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.77458145224!2d31.171804364023605!3d30.05946279188059!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa60b21beeb%3A0x79dfb296e8423bba!2sCairo%2C%20Cairo%20Governorate!5e0!3m2!1sen!2seg!4v1713374828345!5m2!1sen!2seg" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold mb-3">Solid<span class="text-primary">Build</span></h3>
+                    <p class="text-white-50" data-i18n="footerText">Building the future with precision, quality, and commitment. Your trusted partner in construction and concrete works.</p>
+                    <div class="social-links mt-4">
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3 fs-5"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-2">
+                    <h5 class="fw-bold mb-3" data-i18n="footerLinksTitle">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="#home" class="text-white-50 text-decoration-none" data-i18n="navHome">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none" data-i18n="navAbout">About Us</a></li>
+                        <li class="mb-2"><a href="#services" class="text-white-50 text-decoration-none" data-i18n="navServices">Services</a></li>
+                        <li class="mb-2"><a href="#projects" class="text-white-50 text-decoration-none" data-i18n="navProjects">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="fw-bold mb-3" data-i18n="footerNewsletter">Newsletter</h5>
+                    <p class="text-white-50" data-i18n="footerNewsletterText">Subscribe to our newsletter for the latest updates and offers.</p>
+                    <form class="d-flex mt-3" onsubmit="event.preventDefault();">
+                        <input type="email" class="form-control me-2" placeholder="Email Address" required>
+                        <button class="btn btn-primary" type="submit" data-i18n="subscribeBtn">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-3 mt-4 text-center">
+                <p class="text-white-50 mb-0">&copy; <span id="currentYear"></span> SolidBuild. <span data-i18n="footerRights">All Rights Reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
